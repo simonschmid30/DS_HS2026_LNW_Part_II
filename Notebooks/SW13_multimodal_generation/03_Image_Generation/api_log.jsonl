@@ -1,0 +1,35 @@
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "variants/example_a.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a stormy ocean with high waves, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "variants/example_b.png"}
+{"prompt": "Does the image show stormy water, with high waves or a dark storm sky? Give a short reason.", "model": "gpt-6-luna", "answer": "{\"matches\":false,\"reason\":\"The water is calm and reflective, and the sky is softly lit rather than dark or stormy.\"}", "input_tokens": 376, "output_tokens": 35}
+{"prompt": "Does the image show stormy water, with high waves or a dark storm sky? Give a short reason.", "model": "gpt-6-luna", "answer": "{\"matches\":true,\"reason\":\"The water has large, choppy waves, and dark storm clouds fill the sky.\"}", "input_tokens": 376, "output_tokens": 32}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "variants/example_b.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "names/variant_a_1.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "names/variant_a_2.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "names/variant_a_2.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "names/variant_b_1.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "names/variant_b_2.png"}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "variants/variant_a_1.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at dawn, soft light, wide shot", "model": "gpt-image-2", "answer": "variants/variant_a_2.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "variants/variant_b_1.png"}
+{"prompt": "a small red wooden rowboat with two oars, on a mountain lake, at night, in moonlight, wide shot", "model": "gpt-image-2", "answer": "variants/variant_b_2.png"}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show the secene at night?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 353, "output_tokens": 12}
+{"prompt": "Does the image show a nighttime scene?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 351, "output_tokens": 12}
+{"prompt": "Does the image show a nighttime scene?", "model": "gpt-6-luna", "answer": "{\"api\":false}", "input_tokens": 351, "output_tokens": 12}
+{"prompt": "Does the image show a nighttime scene?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 351, "output_tokens": 12}
+{"prompt": "Does the image show a nighttime scene?", "model": "gpt-6-luna", "answer": "{\"api\":true}", "input_tokens": 351, "output_tokens": 12}
