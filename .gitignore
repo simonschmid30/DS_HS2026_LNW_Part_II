@@ -35,10 +35,8 @@ Thumbs.db
 # Slides
 slides/
 
-# Tasks
-LNW_II/
-AP01/
-AP02/
-AP01*
-AP02*
-DS_HS2026_LNW_II_Aufgaben/
+**.pdf
+**.zip
+**.csv
+**.pkl
+**.index
